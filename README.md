@@ -1,3 +1,5 @@
+[![Chronexium Labs — White Rabbit Oracle](./banner.png)](https://white-rabbit-oracle.com/)
+
 # CHRONEXIUM LABS
 
 **Research Division of White Rabbit Oracle**  
